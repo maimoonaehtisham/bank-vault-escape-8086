@@ -81,8 +81,6 @@ The project demonstrates how fundamental 8086 Assembly concepts can be used to d
 
 ## 📁 Project Structure
 
-## 📁 Project Structure
-
 ```text
 BANK-VAULT-ESCAPE/
 │
