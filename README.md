@@ -81,17 +81,27 @@ The project demonstrates how fundamental 8086 Assembly concepts can be used to d
 
 ## 📁 Project Structure
 
+## 📁 Project Structure
+
 ```text
 BANK-VAULT-ESCAPE/
 │
-├── src/
-│   └── BankVaultEscape.asm
-│
-├── screenshots/
+├── docs/
+│   ├── game-flowchart.md
+│   └── project-documentation.md
 │
 ├── outputs/
+│   ├── 01-Login-Screen.png
+│   ├── 02-Signup-Screen.png
+│   ├── 03-Main-menu.png
+│   ├── 04-Instructions.png
+│   ├── 05-Room01-Bank-Security-Room.png
+│   ├── 06-Room02-Main-Bank-Vault.png
+│   ├── 07-Victory-Screen.png
+│   └── 08-Exit-Screen.png
 │
-├── docs/
+├── src/
+│   └── Bank-Vault-Escape.asm
 │
 └── README.md
 ```
